@@ -1,0 +1,104 @@
+.auth-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.logo-section {
+    text-align: center;
+    margin-left: 300px;
+
+}
+
+.logo-img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.logo-text {
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 28px;
+}
+
+.auth-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 350px;
+    color: black;
+    text-align: center;
+    border: none;
+}
+
+.btn-submit {
+    background-color: black;
+    border: none;
+    color: white;
+    padding: 12px;
+    width: 100%;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    width: 48%;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.social-icon {
+    width: 30px;
+    margin: 5px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.line {
+    flex: 1;
+    border-bottom: 1px solid black;
+    margin: 5px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+.login-text {
+    margin-top: 10px;
+}
+
+.login-link {
+    color: blue;
+}

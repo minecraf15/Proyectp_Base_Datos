@@ -1,0 +1,151 @@
+/* 📌 Estilos generales del Sidebar */
+.sidebar {
+  position: fixed;
+  top: 70px; /* Ajustar según la altura del Navbar */
+  left: 0;
+  width: 250px;
+  height: calc(100vh - 56px); /* Para que ocupe toda la pantalla excepto el Navbar */
+  background: #1E1E2D;
+  color: white;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  transform: translateX(-100%);
+  box-shadow: 4px 0px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Sidebar cuando está visible */
+.sidebar.visible {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* 📌 Estilos para el contenido del sidebar */
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 📌 Información del usuario en el Sidebar */
+.user-info {
+  text-align: center;
+  margin-bottom: 30px; /* Espaciado entre avatar y menú */
+  width: 100%;
+}
+
+.user-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid white;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.user-avatar:hover {
+  transform: scale(1.1);
+}
+
+.user-info h3 {
+  margin: 10px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.user-info p {
+  color: #B0B0B0;
+  font-size: 14px;
+}
+
+/* 📌 Menú de navegación en el Sidebar */
+.sidebar-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: block; /* Cambié a display: block para asegurar que los items estén uno debajo del otro */
+}
+
+.sidebar-menu ul li {
+  margin-bottom: 50px; /* Aumenté el espaciado entre los elementos del menú */
+}
+
+/* Estilos para los enlaces del menú */
+.sidebar-menu a {
+  text-decoration: none; /* Quitar subrayado */
+  color: #ffffff; /* Color del texto en blanco para contraste */
+  padding: 10px 15px; /* Padding para los enlaces */
+  border-radius: 30px; /* Bordes redondeados */
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Estilo al pasar el ratón sobre los enlaces del menú */
+.sidebar-menu a:hover {
+  background-color: #33334D;  /* Tono oscuro similar al Sidebar */
+  color: #ffffff;  /* Texto blanco */
+}
+
+/* 📌 Iconos del menú */
+.icon {
+  margin-right: 15px;
+  font-size: 20px;
+}
+
+/* 📌 Estilo del botón de cierre de sesión */
+.logout-btn {
+  margin-top: auto;
+  padding: 12px 20px;
+  background: #D9534F;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+  text-align: center;
+  transition: background 0.3s, transform 0.2s ease-in-out;
+  border-radius: 6px;
+}
+
+.logout-btn:hover {
+  background: #C9302C;
+  transform: scale(1.05);
+}
+
+/* 🎯 Estilos responsivos */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    width: 200px; /* Sidebar más pequeño en móviles */
+  }
+
+  .menu a {
+    font-size: 14px; /* Reduce el tamaño del texto */
+    padding: 10px 15px;
+  }
+
+  .icon {
+    font-size: 16px; /* Iconos más pequeños */
+  }
+
+  .user-avatar {
+    width: 60px; /* Avatar más pequeño */
+    height: 60px;
+  }
+
+  .user-info h3 {
+    font-size: 16px; /* Reducir tamaño del nombre */
+  }
+
+  .user-info p {
+    font-size: 12px; /* Reducir tamaño del rol */
+  }
+
+  .logout-btn {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+}

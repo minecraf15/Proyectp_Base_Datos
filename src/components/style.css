@@ -1,0 +1,44 @@
+
+/* MainPanel.css */
+.main-panel {
+  flex-grow: 1;
+  padding: 20px;
+}
+.subtitle__12{
+  font-size: 30px;
+}
+/* RightPanel.css */
+.right-panel {
+  width: 300px;
+  background-color: #f8f8f8;
+  padding: 20px;
+  border-left: 1px solid #ddd; /* Línea divisoria izquierda */
+  display: flex;
+  flex-direction: column; /* Para alinear verticalmente */
+  align-items: center; /* Centrar horizontalmente */
+}
+
+.right-panel img {
+  max-width: 100%; /* Para que la imagen no se salga del contenedor */
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* App.css (Estilos generales) */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+
+}
+
+.main-content {
+  display: flex;
+  flex-grow: 1;
+}
+
+body { /* Estilos para el body */
+  margin: 0; /* Quitar márgenes por defecto */
+  font-family: sans-serif; /* Fuente de letra */
+  
+}

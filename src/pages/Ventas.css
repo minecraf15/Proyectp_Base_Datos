@@ -1,0 +1,264 @@
+/* Estilos generales */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.sales-body {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+  margin: 0;
+}
+
+/* Contenedor principal */
+.sales-container {
+  width: 100%;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f9f9f9; /* Fondo claro */
+  color: #333; /* Texto oscuro */
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Encabezado */
+.header {
+  background: linear-gradient(135deg, #3c3f56, #2d3246); /* Colores oscuros para el gradiente */
+  color: white;
+  padding: 18px;
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  border-radius: 12px 12px 0 0;
+  letter-spacing: 1px;
+}
+
+/* Paneles de productos y carrito */
+.sales-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.products-panel, .cart-panel {
+  background: #fff; /* Fondo blanco */
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  min-width: 250px;
+  transition: transform 0.2s ease-in-out;
+  margin-bottom: 20px;
+}
+
+.products-panel:hover, .cart-panel:hover {
+  transform: translateY(-5px);
+}
+
+/* Tablas */
+.product-table, .cart-table, .history-table, .overview-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.product-table th, .cart-table th, .history-table th, .overview-table th {
+  background: linear-gradient(135deg, #3c3f56, #2d3246); /* Colores oscuros para las cabeceras */
+  color: white;
+  font-weight: 600;
+  padding: 14px;
+  text-transform: uppercase;
+  text-align: left;
+  letter-spacing: 1px;
+}
+
+.product-table td, .cart-table td, .history-table td, .overview-table td {
+  border-bottom: 1px solid #ddd; /* Borde claro */
+  padding: 12px;
+  text-align: center;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 200px;
+  text-overflow: ellipsis;
+}
+
+.product-table tr:last-child td,
+.cart-table tr:last-child td,
+.history-table tr:last-child td,
+.overview-table tr:last-child td {
+  border-bottom: none;
+}
+
+.product-table tr:nth-child(even),
+.cart-table tr:nth-child(even),
+.history-table tr:nth-child(even),
+.overview-table tr:nth-child(even) {
+  background-color: #f2f2f2; /* Fila par más clara */
+}
+
+.product-table tr:hover,
+.cart-table tr:hover,
+.history-table tr:hover,
+.overview-table tr:hover {
+  background-color: #e6e6e6; /* Hover más claro */
+  transition: 0.2s;
+}
+
+/* Botones */
+.add-btn, .delete-btn, .confirm-btn, .view-button {
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+  display: inline-block;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.add-btn {
+  background:#007bff; /* Verde oscuro */
+  color: white;
+}
+
+.add-btn:hover {
+  background: #0056b3; /* Hover más oscuro */
+}
+
+.delete-btn {
+  background: #dc3545; /* Rojo oscuro */
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #b52b3a; /* Hover más oscuro */
+}
+
+.confirm-btn {
+  background: #007bff; /* Azul oscuro */
+  color: white;
+  font-size: 16px;
+  display: block;
+  margin: 20px auto;
+  width: fit-content;
+}
+
+.confirm-btn:hover {
+  background: #0056b3; /* Hover más oscuro */
+}
+
+.view-button {
+  background: #6c757d; /* Gris oscuro */
+  color: white;
+}
+
+.view-button:hover {
+  background: #5a6268; /* Hover más oscuro */
+}
+
+/* Mejoras en la responsividad */
+@media (max-width: 768px) {
+  .sales-body {
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .sales-container {
+    padding: 20px;
+  }
+
+  .products-panel, .cart-panel {
+    flex: 1 0 100%;
+  }
+
+  .product-table, .cart-table {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .product-table td, .cart-table td {
+    padding: 8px;
+    font-size: 14px;
+    max-width: 150px;
+  }
+}
+
+/* Estilo para el contenedor del método de pago */
+.payment-method {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 20px auto;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Estilo para el encabezado de 'Método de pago' */
+.payment-method h3 {
+  font-size: 20px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 12px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Estilo para el select */
+.payment-method select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  color: #555;
+  background-color: #f8f9fa;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  appearance: none; /* Elimina el estilo por defecto del navegador */
+  transition: 0.3s ease;
+}
+
+/* Estilo para cuando se pasa el ratón sobre el select */
+.payment-method select:hover {
+  border-color: #007bff; /* Color verde al pasar el mouse */
+}
+
+/* Estilo para cuando se tiene el select enfocado */
+.payment-method select:focus {
+  outline: none;
+  border-color:#007bff; /* Verde más intenso al enfocar */
+  box-shadow: 0 0 5px rgba(0, 17, 255, 0.5); /* Sombra verde */
+}
+
+/* Agrega un ícono o una flecha estilizada al select (opcional) */
+.payment-method select::-ms-expand {
+  display: none; /* Para eliminar la flecha en navegadores antiguos */
+}
+
+.payment-method select option {
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* Mejoras para responsividad */
+@media (max-width: 768px) {
+  .payment-method {
+    padding: 15px;
+    width: 90%;
+  }
+
+  .payment-method h3 {
+    font-size: 18px;
+  }
+
+  .payment-method select {
+    font-size: 14px;
+    padding: 10px;
+  }
+}

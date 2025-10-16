@@ -1,0 +1,197 @@
+/* Estilos de Usuarios */
+.usuarios-container {
+    padding: 40px;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    background-color: #f1f3f5;
+    font-family: 'Arial', sans-serif;
+    width: 100%;
+}
+
+/* Título de la sección de usuarios */
+.usuarios-title {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #007bff;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0, 123, 255, 0.4); /* Efecto de sombra en el texto */
+}
+
+/* Tabla */
+.usuarios-table {
+    width: 90%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background-color: #fff;
+    color: #333;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra más pronunciada */
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 50px;
+    transform: scale(1.01); /* Efecto de transformación para que se vea más vibrante */
+    transition: transform 0.3s ease-in-out;
+}
+
+.usuarios-table:hover {
+    transform: scale(1.05); /* Al pasar el ratón, la tabla se agranda ligeramente */
+}
+
+.usuarios-table th, .usuarios-table td {
+    padding: 15px;
+    font-size: 1rem;
+}
+
+.usuarios-table thead {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+}
+
+.usuarios-table tbody tr:nth-child(even) {
+    background-color: #f7f9fc;
+}
+
+.usuarios-table tbody tr:hover {
+    background-color: #e0e7ff; /* Cambio de color al pasar el ratón */
+    transition: background-color 0.3s ease;
+}
+
+/* Formulario */
+.usuarios-form {
+    width: 90%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    margin-top: 50px;
+    transition: all 0.3s ease-in-out;
+}
+
+.usuarios-form:hover {
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.2); /* Efecto de sombra al pasar el ratón */
+    transform: scale(1.02);
+}
+
+/* Grid para inputs en 3 columnas */
+.usuarios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 30px;
+    width: 100%;
+}
+
+/* Inputs */
+.usuarios-input {
+    padding: 12px;
+    background-color: #f1f3f5;
+    color: #333;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 1rem;
+    width: 100%;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.usuarios-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+.usuarios-input::placeholder {
+    color: #888;
+    font-size: 1rem;
+}
+
+/* Botones */
+.usuarios-button {
+    padding: 12px 18px;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.usuarios-button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px); /* Efecto de levitar al pasar el ratón */
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.usuarios-btn-agregar { background-color: #28a745; }
+.usuarios-btn-agregar:hover { background-color: #218838; }
+
+.usuarios-btn-actualizar { background-color: #ffc107; }
+.usuarios-btn-actualizar:hover { background-color: #e0a800; }
+
+.usuarios-btn-eliminar { background-color: #dc3545; }
+.usuarios-btn-eliminar:hover { background-color: #c82333; }
+
+.usuarios-btn-salir { background-color: #6c757d; }
+.usuarios-btn-salir:hover { background-color: #5a6268; }
+
+/* Contenedor de iconos de acciones */
+.icon-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 10px;
+}
+
+/* Estilos de los iconos */
+.icon-action {
+    font-size: 1.8rem;
+    color: #007bff;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.icon-action:hover {
+    color: #0056b3;
+    transform: scale(1.2); /* Efecto de zoom al pasar el ratón */
+}
+
+/* Contenedor de botones principales */
+.btn-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Media Queries para mejorar la experiencia móvil */
+@media (max-width: 768px) {
+    .usuarios-grid {
+        grid-template-columns: 1fr 1fr; /* 2 columnas en pantallas más pequeñas */
+    }
+
+    .usuarios-table {
+        width: 100%;
+        font-size: 0.9rem;
+    }
+
+    .usuarios-input {
+        font-size: 0.9rem;
+    }
+
+    .usuarios-form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .usuarios-title {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+}
