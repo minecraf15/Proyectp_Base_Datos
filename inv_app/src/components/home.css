@@ -1,0 +1,407 @@
+.body_home {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #e0f2f7, #ffffff);
+    color: #333;
+}
+
+.container_2 {
+    background: linear-gradient(to right, #4568DC, #B06AB3);
+    /* Degradado de fondo */
+    padding: 100px 0;
+    text-align: center;
+    color: white;
+}
+
+.announcement_2 {
+    background-color: rgba(255, 255, 255, 0.2);
+    /* Fondo semi-transparente */
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px;
+    /* Ancho máximo del contenedor */
+    margin: 0 auto 20px;
+
+    font-size: 1.1em;
+}
+
+.h1_1 {
+    font-size: 3.5em;
+    /* Tamaño de título más grande */
+    margin-bottom: 20px;
+    font-weight: 600;
+    /* Título más destacado */
+}
+
+.p_1 {
+    font-size: 1.3em;
+    /* Tamaño de párrafo más grande */
+    margin-bottom: 40px;
+    line-height: 1.6;
+    /* Mejora la legibilidad del párrafo */
+}
+
+.buttons_1 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    /* Espacio entre botones */
+    padding: 20px; /* Añade espacio alrededor de los botones */   
+}
+
+.white-button_2 {
+    padding: 15px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    /* Tamaño de letra más grande */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 500;
+    /* Botones más destacados */
+}
+
+.green-button_1 {
+    background-color: #4CAF50;
+    /* Verde principal */
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Efecto al pasar el mouse */
+.green-button_1:hover {
+    background-color: #45a049;
+    /* Un tono más oscuro de verde */
+    transform: scale(1.05);
+    /* Ligero aumento de tamaño */
+}
+
+/* Efecto al hacer clic */
+.green-button_1:active {
+    background-color: #3e8e41;
+    /* Verde más oscuro */
+    transform: scale(0.95);
+    /* Ligero encogimiento */
+}
+
+/* Efecto de enfoque (accesibilidad) */
+.green-button_1:focus {
+    outline: 2px solid #2e7031;
+    /* Borde de enfoque */
+    outline-offset: 2px;
+}
+
+
+.white-button_1 {
+    background-color: white;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+
+.second-step_1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    width: 80%;
+    margin: 40px auto;
+    background-color: #f8f8f8;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.left-column_1 {
+    text-align: left;
+}
+
+.left-column_1 h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333 !important;
+}
+
+.features_1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.feature_1 {
+    display: flex;
+    align-items: center;
+}
+
+.feature_1 img {
+    width: 80px;
+    height: 80px;
+    margin-right: 20px;
+}
+
+.right-column_1 {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.right-column_1 img {
+    max-width: 100%;
+    height: auto;
+}
+
+.improved-process_1 {
+    background-color: #e0f2f7;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* Estilos para el paso 3 */
+.step-3_1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    background-color: #f8f8f8;
+    width: 80%;
+    /* Ancho para el step-3 */
+    margin: 40px auto;
+    /* Margen arriba y abajo y centrado */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.title_1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title_1 h2 {
+    font-size: 2em;
+    color: #333;
+}
+
+.title_1 .subtitle h3 {
+    font-size: 1.5em;
+    color: #555;
+    margin-top: 10px;
+}
+
+.title_1 p {
+    font-size: 1em;
+    color: #777;
+    margin-top: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.features_1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    /* Asegura que las características ocupen todo el ancho del contenedor */
+}
+
+.feature_1 {
+    display: flex;
+    flex-direction: column;
+    /* Alinea los elementos verticalmente */
+    align-items: center;
+    /* Centra los elementos horizontalmente */
+    text-align: center;
+    /* Centra el texto */
+    width: calc(33.33% - 20px);
+    /* Ajusta el ancho para 3 elementos por fila */
+    box-sizing: border-box;
+    /* Incluye el padding y el border en el ancho */
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.feature_1 .icon {
+    font-size: 3.3em;
+    color: #4caf50;
+    margin-bottom: 40px;
+}
+
+.feature_1 .content {
+    text-align: left;
+}
+
+.feature_1 h4 {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.feature_1 p {
+    font-size: 1em;
+    color: #aaa;
+}
+
+.footer_1 .footer-links {
+    margin-bottom: 15px;
+}
+
+.footer_1 .footer-links a {
+    color: #ddd;
+    /* Color gris claro para los enlaces */
+    margin: 0 20px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    /* Transición para el hover */
+}
+
+.footer_1 .footer-links a:hover {
+    color: white;
+    /* Color blanco al pasar el mouse */
+}
+
+.footer_1 .social-icons a {
+    color: white;
+    margin: 0 15px;
+    font-size: 1.4em;
+    /* Tamaño de fuente más grande */
+    transition: transform 0.3s ease;
+    /* Transición para el hover */
+}
+
+.footer_1 .social-icons a:hover {
+    transform: scale(1.1);
+    /* Escala al pasar el mouse */
+}
+
+.footer_1 {
+    background-color: #333;
+    /* Gris oscuro */
+    color: white;
+    padding: 30px;
+    /* Aumentamos el padding */
+    text-align: center;
+}
+
+.ubicacion {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    margin: 40px auto;
+}
+
+.ubicacion h2 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.ubicacion p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.info {
+    font-size: 1.1em;
+    color: #333;
+}
+
+.info p {
+    margin: 10px 0;
+}
+
+.info i {
+    color: #4caf50;
+    margin-right: 10px;
+}
+
+.features_1-horizontal {
+    display: flex;
+    flex-wrap: wrap;
+    /* Permite que los elementos se ajusten al ancho */
+    gap: 20px;
+
+}
+
+.contact-section {
+    background-color: #4CAF50;
+    /* Verde */
+    color: white;
+    padding: 60px;
+    /* Aumentamos el padding */
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 2.5em;
+    /* Aumentamos el tamaño del título */
+    margin-bottom: 30px;
+}
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    /* Aumentamos el espacio entre los detalles */
+}
+
+.contact-details div {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    /* Fondo semi-transparente */
+    padding: 20px 30px;
+    /* Añadimos padding */
+    border-radius: 10px;
+    /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Sombra */
+    transition: transform 0.3s ease;
+    /* Transición para el hover */
+}
+
+.contact-details div:hover {
+    transform: scale(1.05);
+    /* Escala al pasar el mouse */
+}
+
+.contact-details i {
+    margin-right: 15px;
+    font-size: 1.5em;
+    /* Aumentamos el tamaño del icono */
+    color: #fff;
+    /* Color blanco para los iconos */
+}
+
+.contact-details span {
+    font-weight: 600;
+    font-size: 1.1em;
+    /* Tamaño de fuente más grande */
+}

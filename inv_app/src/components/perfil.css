@@ -1,0 +1,150 @@
+/* Estilos generales */
+.body{
+    font-family: 'Inter', sans-serif;
+    background: #f7f9fc; /* Color de fondo suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Contenedor principal */
+.edit_2 {
+    width: 90%;
+    max-width: 650px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Título */
+.h_2 {
+    font-size: 2.5em; /* Aumentado para mayor impacto */
+    color: #4A5568;
+    margin-bottom: 20px; /* Espaciado aumentado */
+}
+
+/* Pe-stañas */
+.tabs_2 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+.tabs_2 button {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1em; /* Aumentado para mejor legibilidad */
+    cursor: pointer;
+    color: #718096;
+    transition: all 0.3s ease;
+}
+
+.tabs_2 button:hover, .tabs_2 button.active {
+    color: #2b6cb0;
+    font-weight: bold;
+    border-bottom: 3px solid #2b6cb0;
+}
+
+/* Diseño de las columnas */
+.form-group_2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px; /* Aumentado para mayor separación */
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group_2 div {
+    background: #f8fafc;
+    padding: 15px; /* Aumentado para mayor comodidad */
+    border-radius: 8px;
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.form-group_2 label {
+    font-size: 1em; /* Aumentado para mejor legibilidad */
+    font-weight: bold;
+    color: #4A5568;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group_2 input {
+    width: 100%;
+    padding: 12px; /* Aumentado para mayor comodidad */
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 1em;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.form-group_2 input:focus {
+    outline: none;
+    border-color: #2b6cb0;
+    background: #ebf8ff;
+}
+
+/* Redes Sociales */
+.h_3 {
+    font-size: 1.6em; /* Aumentado para mayor impacto */
+    color: #4A5568;
+    margin-bottom: 15px;
+}
+
+/* Iconos de redes sociales */
+.social_2 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f8fafc;
+    padding: 12px; /* Aumentado para mayor comodidad */
+    border-radius: 8px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.social_2 img {
+    width: 40px; /* Aumentado para mejor visibilidad */
+    height: 40px; /* Aumentado para mejor visibilidad */
+    transition: transform 0.3s ease;
+}
+
+.social_2 img:hover {
+    transform: scale(1.1);
+}
+
+/* Botón de actualización */
+.update-button_2 {
+    background: #2b6cb0;
+    color: white;
+    padding: 15px; /* Aumentado para mayor comodidad */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.2em; /* Aumentado para mejor legibilidad */
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.update-button_2:hover {
+    background: #2c5282;
+    transform: translateY(-2px);
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .form-group_2 {
+        grid-template-columns: 1fr;
+
+}
+}
